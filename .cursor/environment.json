@@ -1,0 +1,9 @@
+{
+  "install": "bash /agent/repos/some1sjourney/.cursor/install.sh",
+  "start": "bash /agent/repos/some1sjourney/.cursor/start.sh",
+  "ports": [
+    { "name": "game-server", "port": 3000 },
+    { "name": "web", "port": 3001 },
+    { "name": "expo-web", "port": 8081 }
+  ]
+}
